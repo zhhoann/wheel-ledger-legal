@@ -1,0 +1,6 @@
+/* 兩頁共用的樣式 */
+:root{color-scheme:light dark;--bg:light-dark(#ebe9e3,#1f1510);--ink:light-dark(#3b2417,#efe3cf);--mute:light-dark(#5f4a3a,#b8a083);--line:light-dark(#c6beb6,#4a372a)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 -apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+main{max-width:680px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+small,.mute{color:var(--mute)}a{color:inherit}ul{padding-left:1.3em}nav{margin-bottom:24px}
